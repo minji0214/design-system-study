@@ -1,0 +1,52 @@
+name: Sync Figma Tokens
+
+on:
+  repository_dispatch:
+    types: [tokens-updated]
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout hong-kong repo
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install
+
+      - name: Fetch latest tokens.json from tokens-figma
+        run: |
+          curl -f -o tokens.json \
+            https://raw.githubusercontent.com/minji0214/tokens-figma/main/tokens.json
+          echo "tokens.json downloaded successfully"
+
+      - name: Transform tokens with Style Dictionary
+        run: pnpm sync:tokens
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: 'chore: sync tokens from figma'
+          title: 'chore: sync tokens from figma'
+          body: |
+            Figma Token Studio에서 자동으로 생성된 PR입니다.
+
+            **변경 파일:** `packages/tokens/src/globals.css`
+
+            이 PR은 `tokens-figma` repo에 push가 발생했을 때 자동으로 생성됩니다.
+          branch: chore/sync-tokens
+          delete-branch: true
+          labels: 'tokens,automated'
