@@ -1,60 +1,30 @@
 {
-  "name": "minji-design-system-study",
-  "description": "Design system study with Vite, React, and Storybook",
-  "private": false,
-  "version": "0.0.0",
+  "name": "hong-kong",
+  "private": true,
   "type": "module",
-  "files": [
-    "src/components",
-    "index.css"
-  ],
-  "main": "src/components/.tsx",
-  "publishConfig": {
-    "access": "public"
-  },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
-    "chromatic": "chromatic --exit-zero-on-changes",
-    "test-storybook": "test-storybook"
-  },
-  "dependencies": {
-    "@fontsource/noto-sans-kr": "^5.0.18",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "build": "pnpm --filter './packages/*' build",
+    "dev:storybook": "pnpm --filter '@hk/storybook' dev",
+    "build:storybook": "pnpm --filter '@hk/storybook' build",
+    "test": "vitest",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "sync:tokens": "tsx scripts/transform-tokens.ts"
   },
   "devDependencies": {
-    "@chromatic-com/storybook": "^1.2.22",
-    "@storybook/addon-a11y": "^8.0.6",
-    "@storybook/addon-essentials": "^8.0.0",
-    "@storybook/addon-interactions": "^8.0.6",
-    "@storybook/addon-links": "^8.0.0",
-    "@storybook/addon-onboarding": "^8.0.0",
-    "@storybook/blocks": "^8.0.0",
-    "@storybook/builder-vite": "^8.0.0",
-    "@storybook/react": "^8.0.0",
-    "@storybook/react-vite": "^8.0.0",
-    "@storybook/test": "^8.0.6",
-    "@types/react": "^18.2.64",
-    "@types/react-dom": "^18.2.21",
-    "@typescript-eslint/eslint-plugin": "^7.1.1",
-    "@typescript-eslint/parser": "^7.1.1",
+    "@biomejs/biome": "^2.4.10",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.0.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.2.1",
-    "autoprefixer": "^10.4.18",
-    "axe-playwright": "^2.0.1",
-    "chromatic": "^11.3.0",
-    "eslint": "^8.57.0",
-    "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-react-refresh": "^0.4.5",
-    "eslint-plugin-storybook": "^0.8.0",
-    "postcss": "^8.4.35",
-    "storybook": "^8.0.0",
-    "tailwindcss": "^3.4.1",
-    "typescript": "^5.2.2",
-    "vite": "^5.1.6"
+    "happy-dom": "^15.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsx": "^4.19.2",
+    "tsup": "^8.4.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
   }
 }
