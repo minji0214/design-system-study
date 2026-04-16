@@ -1,0 +1,12 @@
+{
+  "name": "@hk/tokens",
+  "version": "0.0.1",
+  "description": "Design tokens for hong-kong design system (auto-generated from Figma)",
+  "private": false,
+  "type": "module",
+  "exports": {
+    ".": "./src/globals.css"
+  },
+  "files": ["src"],
+  "license": "MIT"
+}
