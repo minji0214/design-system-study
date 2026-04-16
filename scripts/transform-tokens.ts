@@ -36,7 +36,9 @@ StyleDictionary.registerTransform({
       .replace(/^fontsizes-/, 'font-size-')
       .replace(/^fontweights-/, 'font-weight-')
       .replace(/^lineheights-/, 'line-height-')
-      .replace(/^letterspacings-/, 'letter-spacing-')
+      .replace(/^letterspacing-/, 'letter-spacing-')
+      .replace(/^fontfamilies-/, 'font-family-')
+      .replace(/^paragraphspacing-/, 'paragraph-spacing-')
   },
 })
 
@@ -65,3 +67,4 @@ const sd = new StyleDictionary({
 
 await sd.buildAllPlatforms()
 console.log('✅ tokens synced → packages/tokens/src/globals.css')
+console.warn('⚠️  Known limitations: font-weight tokens from Figma may use string values (Regular/Bold) instead of numeric. Letter-spacing tokens may use % instead of px/em. Review these manually in packages/tokens/src/globals.css if used in components.')

@@ -1,5 +1,5 @@
 /* AUTO-GENERATED — DO NOT EDIT MANUALLY */
-/* Last synced: 2026-04-16T12:37:12.592Z */
+/* Last synced: 2026-04-16T12:40:33.062Z */
 
 @theme {
   --dimension-scale: 2px;
@@ -113,15 +113,15 @@
   --opacity-low: 10%;
   --opacity-md: 50%;
   --opacity-high: 90%;
-  --fontfamilies-heading: Inter;
-  --fontfamilies-body: Roboto;
+  --font-family-heading: Inter;
+  --font-family-body: Roboto;
   --line-height-heading: 110%;
   --line-height-body: 140%;
-  --letterspacing-default: 0;
-  --letterspacing-increased: 150%;
-  --letterspacing-decreased: -5%;
-  --paragraphspacing-h1: 32px;
-  --paragraphspacing-h2: 26px;
+  --letter-spacing-default: 0;
+  --letter-spacing-increased: 150%;
+  --letter-spacing-decreased: -5%;
+  --paragraph-spacing-h1: 32px;
+  --paragraph-spacing-h2: 26px;
   --font-weight-headingregular: Regular;
   --font-weight-headingbold: Bold;
   --font-weight-bodyregular: Regular;
