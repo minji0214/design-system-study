@@ -1,0 +1,58 @@
+{
+  "name": "@hk/button",
+  "version": "0.0.1",
+  "description": "Button component for hong-kong design system",
+  "private": false,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist node_modules",
+    "lint": "biome lint src",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepack": "pnpm run build"
+  },
+  "dependencies": {
+    "@hk/utils": "workspace:*",
+    "@radix-ui/react-slot": "^1.1.0",
+    "class-variance-authority": "^0.7.1"
+  },
+  "peerDependencies": {
+    "react": ">= 18",
+    "react-dom": ">= 18"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "*",
+    "@storybook/react": "*",
+    "@storybook/react-vite": "*",
+    "@storybook/test": "*",
+    "@testing-library/jest-dom": "*",
+    "@testing-library/react": "*",
+    "@testing-library/user-event": "^14.6.1",
+    "happy-dom": "*",
+    "react": "*",
+    "react-dom": "*",
+    "storybook": "*",
+    "tsup": "*",
+    "typescript": "*",
+    "vitest": "*"
+  },
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "import": {
+          "types": "./dist/index.d.ts",
+          "default": "./dist/index.js"
+        },
+        "require": {
+          "types": "./dist/index.d.cts",
+          "default": "./dist/index.cjs"
+        }
+      }
+    }
+  },
+  "license": "MIT"
+}
