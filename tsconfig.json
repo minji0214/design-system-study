@@ -12,7 +12,8 @@
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
     "target": "ESNext",
-    "verbatimModuleSyntax": true
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true
   },
   "exclude": ["**/dist", "**/node_modules", "**/storybook-static"]
 }
