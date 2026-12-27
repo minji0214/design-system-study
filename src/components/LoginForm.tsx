@@ -24,7 +24,7 @@ export default function LoginForm({ onSubmit = () => {} }: { onSubmit?: () => vo
         iconPath={"/icons/ic-cancel.svg"}
         children={"이메일을 확인해 주세요"}
       />
-      <Label htmlFor="email">비밀번호</Label>
+      <Label htmlFor="password">비밀번호</Label>
       <DefaultTextField
         onClick={() => {
           setPassword("");
