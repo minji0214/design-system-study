@@ -1,9 +1,9 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import DefaultTextField from "./DefaultTextField";
 import Label from "./Label";
 import PrimaryButton from "./PrimaryButton";
 
-export default function LoginForm() {
+export default function LoginForm({ onSubmit = () => {} }: { onSubmit?: () => void }) {
   const [email, setEmail] = useState<string>("");
   const [password, setPassword] = useState<string>("");
   return (
@@ -42,7 +42,7 @@ export default function LoginForm() {
       />
       <PrimaryButton
         isDisabled={!email || !password}
-        onClick={() => {}}
+        onClick={onSubmit}
         theme={"dark"}
       >
         로그인

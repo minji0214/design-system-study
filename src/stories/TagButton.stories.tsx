@@ -46,27 +46,6 @@ export const Light: Story = {
   },
 };
 
-export const Social: Story = {
-  args: {
-    isDisabled: false,
-    theme: "social",
-    onClick: fn(),
-    children: "버튼",
-  },
-};
-export const Text: Story = {
-  args: {
-    isDisabled: false,
-    theme: "text",
-    onClick: fn(),
-    children: "버튼",
-  },
-};
-export const Diabled: Story = {
-  args: {
-    isDisabled: true,
-    theme: "social",
-    onClick: fn(),
-    children: "버튼",
-  },
+export const Checked: Story = {
+  args: { ...Dark.args, isChecked: true },
 };

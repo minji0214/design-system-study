@@ -1,5 +1,3 @@
-import React, { Children } from "react";
-
 export interface IErrorMessageProps {
   children: string;
 }

@@ -13,7 +13,7 @@ const meta = {
 
   argTypes: {
     tagList: {
-      control: "array",
+      control: "object",
       description: "태그 리스트",
       defaultValue: ["태그1", "태그2", "태그3"],
     },

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import TagButton from "./TagButton";
 
 interface ITagListProps<T extends string> {
