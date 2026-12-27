@@ -22,8 +22,8 @@
 }
 
 .storybook-page a {
-  text-decoration: none;
-  color: #1ea7fd;
+  text-decoration: underline;
+  color: #0068ad;
 }
 
 .storybook-page ul {
@@ -42,7 +42,7 @@
   line-height: 12px;
   font-weight: 700;
   background: #e7fdd8;
-  color: #66bf3c;
+  color: #347321;
   padding: 4px 12px;
   margin-right: 10px;
   vertical-align: top;
@@ -65,5 +65,5 @@
 }
 
 .storybook-page .tip-wrapper svg path {
-  fill: #1ea7fd;
+  fill: #0068ad;
 }

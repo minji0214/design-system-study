@@ -30,7 +30,7 @@ export const Submitted: Story = {
     const canvas = within(canvasElement);
     //원라인 작성시 추후 바꿔야될 경우가 많다. 무조건 분리해서 작성할것.
     const emailInput = canvas.getByTestId("email");
-    const passwordInput = canvas.getByTestId("password");
+    const passwordInput = canvas.getByLabelText("비밀번호");
     const loginButton = canvas.getByRole("button", { name: "로그인" });
     await step("Enter credentials", async () => {
       await userEvent.type(emailInput, "hi@example.com");
@@ -51,7 +51,7 @@ export const EmptyForm: Story = {
     const canvas = within(canvasElement);
     const emailInput = canvas.getByTestId("email");
     await expect(emailInput).toBeInTheDocument();
-    const passwordInput = canvas.getByTestId("password");
+    const passwordInput = canvas.getByLabelText("비밀번호");
     await expect(passwordInput).toBeInTheDocument();
     const loginButton = canvas.getByRole("button", { name: "로그인" });
     await expect(loginButton).toBeDisabled();
@@ -62,7 +62,7 @@ export const FilledForm: Story = {
     const canvas = within(canvasElement);
     const emailInput = canvas.getByTestId("email");
     await expect(emailInput).toBeInTheDocument();
-    const passwordInput = canvas.getByTestId("password");
+    const passwordInput = canvas.getByLabelText("비밀번호");
     await expect(passwordInput).toBeInTheDocument();
     const loginButton = canvas.getByRole("button", { name: "로그인" });
     await expect(loginButton).toBeInTheDocument();
