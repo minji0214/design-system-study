@@ -55,6 +55,7 @@ type Story = StoryObj<typeof meta>;
 
 export const NavigationBarStory: Story = {
   args: {
+    color: "primary",
     onBackButtonClick: fn(),
     onCloseButtonClick: fn(),
     showBackButton: true,

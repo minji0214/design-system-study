@@ -1,5 +1,3 @@
-import React from "react";
-
 type PrimaryButtonTheme = "dark" | "light" | "social" | "text"; //한줄짜리는 type선언
 
 interface IPrimaryButtonProps {
